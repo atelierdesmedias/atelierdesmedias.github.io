@@ -12,6 +12,6 @@ group :jekyll_plugins do
   gem 'html-proofer', '~> 5.2.3'
   gem 'jekyll-feed', '~>0.18.0'
   gem 'jekyll-paginate-v2'
-  gem 'jekyll-seo-tag', '~> 2.8.0'
+  gem 'jekyll-seo-tag', '~> 2.9.1'
   gem 'jekyll-sitemap', '~> 1.4.0'
 end
