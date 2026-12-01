@@ -5,7 +5,7 @@ source 'https://rubygems.org'
 gem 'jekyll', '~> 4.4.1'
 gem 'mini_magick', '~> 5.4.0'
 gem 'rake', '~> 13.2.1'
-gem 'rubocop', '~> 1.84.1'
+gem 'rubocop', '~> 1.93.0'
 gem 'stringex', '~> 2.8.5'
 
 group :jekyll_plugins do
